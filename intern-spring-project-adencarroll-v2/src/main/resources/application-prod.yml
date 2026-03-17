@@ -1,0 +1,6 @@
+spring:
+    datasource:
+        url: jdbc:mysql://fusion-db.cg18wq0m267f.us-east-1.rds.amazonaws.com:3306/store_users?useSSL=true&allowPublicKeyRetrieval=true&serverTimezone=UTC
+        username: admin
+        password: 
+        driver-class-name: com.mysql.cj.jdbc.Driver
